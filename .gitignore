@@ -1,0 +1,11 @@
+# simon-phillips-ops local ignores (fce4f8)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+.ruff_cache/
